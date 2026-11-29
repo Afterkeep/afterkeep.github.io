@@ -38,6 +38,10 @@
 - What happens to shares when someone dies in Australia? CHESS holdings go through the broker; issuer-sponsored through the registry. Computershare: will + death certificate + indemnity up to A$50,000 a holding, probate above. [https://afterkeep.github.io/guides/shares-after-death-australia/](https://afterkeep.github.io/guides/shares-after-death-australia/)
 - How do I claim a deceased person's unclaimed money in Australia? Search Moneysmart (ASIC) and the state register. The executor claims; ASIC accepts will + death certificate up to $20,000, probate above. No time limit for ASIC money. [https://afterkeep.github.io/guides/unclaimed-money-deceased-estate-australia/](https://afterkeep.github.io/guides/unclaimed-money-deceased-estate-australia/)
 - How do I transfer a car registration after a death in NSW? At a Service NSW Centre with ID, the transfer application, proof of death and estate documents. No fee or stamp duty unless it goes to a buyer. [https://afterkeep.github.io/guides/vehicle-registration-after-death-nsw/](https://afterkeep.github.io/guides/vehicle-registration-after-death-nsw/)
+- How do I transfer a car registration after a death in Victoria? The authorised representative goes to a VicRoads Customer Service Centre with the 'Transfer of registration from a deceased estate' form. A spouse or partner pays no fees and needs no roadworthy. [https://afterkeep.github.io/guides/vehicle-registration-after-death-victoria/](https://afterkeep.github.io/guides/vehicle-registration-after-death-victoria/)
+- How do I transfer a deceased person's car in WA? Form E172 with the death certificate, the will or letters of administration and ID, at a DTMI centre, regional agent or by post (not online). Transfer fee; nominal duty for beneficiaries. [https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/](https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/)
+- How do I transfer a car registration after a death in SA? Joint names transfer automatically. Otherwise the executor signs the registration certificate; $33 fee at Service SA; beneficiaries can claim a stamp duty exemption (MR4). [https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/](https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/)
+- What happens to a .au domain name when the owner dies? Under auDA rule 2.11.4 the executor becomes responsible and must transfer it to an eligible person or cancel it. Renew within 30 days of expiry or it's released. [https://afterkeep.github.io/guides/au-domain-name-after-death/](https://afterkeep.github.io/guides/au-domain-name-after-death/)
 
 ## Platforms
 - [What happens to my Google / Gmail when I die?](https://afterkeep.github.io/platforms/google-gmail/): Google never hands over passwords. If you set up Inactive Account Manager, up to 10 people you chose can download the data you picked once y
@@ -126,6 +130,10 @@
 - [What happens to shares when someone dies in Australia?](https://afterkeep.github.io/guides/shares-after-death-australia/)
 - [How to find and claim a deceased person's unclaimed money in Australia](https://afterkeep.github.io/guides/unclaimed-money-deceased-estate-australia/)
 - [Transfer or cancel a NSW car registration after a death](https://afterkeep.github.io/guides/vehicle-registration-after-death-nsw/)
+- [Transfer or cancel a Victorian car registration after a death](https://afterkeep.github.io/guides/vehicle-registration-after-death-victoria/)
+- [Transfer a WA vehicle licence (car registration) after a death](https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/)
+- [Transfer a car registration after a death in South Australia](https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/)
+- [What happens to a .au domain name when the owner dies?](https://afterkeep.github.io/guides/au-domain-name-after-death/)
 
 ## Full text
 - [llms-full.txt](https://afterkeep.github.io/llms-full.txt): every answer, key fact and FAQ in plain text

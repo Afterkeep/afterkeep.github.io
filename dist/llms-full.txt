@@ -2767,6 +2767,169 @@ Q: What if the car is sold without being transferred first?
 A: Service NSW says that if the vehicle is sold without first being transferred to a person named in a will or other acceptable document, the new operator must meet the normal transfer requirements.
 
 
+## Transfer or cancel a Victorian car registration after a death
+URL: https://afterkeep.github.io/guides/vehicle-registration-after-death-victoria/
+
+In Victoria, the estate's authorised representative settles everything with VicRoads, ideally in one visit to a Customer Service Centre (no appointment needed). First notify VicRoads of the death with a death certificate or similar document, then prove you're the authorised representative in person (will, probate, letters of administration, a solicitor's letter or, for estates under $32,470, a statutory declaration). Then transfer each vehicle with the 'Transfer of registration from a deceased estate' form, or cancel it. A transfer to the spouse or partner needs no roadworthy certificate and no fees; other transfers may need a roadworthy, the transfer fee and motor vehicle duty. Surrender the driver licence too; the estate may get a refund.
+
+Key facts:
+- Do it all in one VicRoads visit
+- Authorised representative proven in person
+- Spouse/partner: no roadworthy, no fees
+- Transfer form within 90 days of becoming representative
+
+Steps:
+1. Notify VicRoads of the death with an original or certified copy of a Births, Deaths and Marriages death certificate, an interim death certificate, a coroner's court letter or form confirming the person's full name, date of birth and date of death, or an English (or NAATI-translated) overseas death certificate. Do this in person at a Customer Service Centre, or by post (certified copy only) to VicRoads, GPO Box 1644, Melbourne VIC 3001.
+2. Establish the authorised representative, in person at a Customer Service Centre, with an original or certified copy of the relevant section of the will, a grant of probate, letters of administration, a solicitor's letter on letterhead saying they represent the estate, or (if the estate is worth less than $32,470) VicRoads' statutory declaration for the administration of a deceased estate. With more than one executor or administrator, bring a letter signed by all of them nominating you.
+3. For each vehicle, complete the 'Transfer of registration from a deceased estate' form: the authorised representative is the disposer and the new registered operator is the acquirer. The form says to lodge it within 90 days of becoming the authorised representative.
+4. Before you go, check the registration is current and the car isn't reported stolen or written off. The acquirer needs a Victorian driver licence or VicRoads customer number, or must attend with evidence of identity.
+5. Work out what's payable. To the spouse or partner: no roadworthy certificate and no fees. To a person with beneficial entitlement: a roadworthy certificate under 30 days old (unless exempt) and the transfer fee. To another person or company: roadworthy, transfer fee and motor vehicle duty. Temporarily to the authorised representative while the estate is settled: the transfer fee only. Permanently to the authorised representative (if not the spouse or a beneficiary): roadworthy, transfer fee and duty.
+6. Lodge transfers in person or by post. VicRoads doesn't keep or copy your documents, and can't return originals, so post certified copies.
+7. Not keeping the car? Cancel the registration with the 'Cancellation and refund request for deceased estate' form, in person at a Customer Service Centre.
+8. Surrender the driver licence with the same cancellation form, in person. The estate may get a refund by cheque to the authorised representative, made out to the estate, less an administration fee. VicRoads doesn't refund learner permits or vessel registrations.
+9. Custom plates go with the car if you transfer them together. To keep them, remove them before the transfer and use the 'Transfer of registration number rights agreement for deceased estate' form. Boats use a separate vessel transfer form, and a boat trailer is transferred separately as a vehicle.
+
+Q: What happens to car registration when someone dies in Victoria?
+A: The estate's authorised representative must transfer or cancel it with VicRoads. VicRoads suggests doing all licence, registration and plate matters in one visit to a Customer Service Centre.
+
+Q: Do I need probate to transfer a car in Victoria?
+A: Not always. VicRoads accepts the relevant section of the will, probate, letters of administration, a solicitor's letter, or for estates worth less than $32,470 a statutory declaration, to establish the authorised representative.
+
+Q: Is there a fee to transfer a deceased person's car to their spouse in Victoria?
+A: No. VicRoads says a transfer to the spouse or partner needs no roadworthy certificate and no fees.
+
+Q: Do I need a roadworthy certificate?
+A: For transfers to a person with beneficial entitlement, another person or company, or permanently to the authorised representative, yes: one under 30 days old unless exempt. Not for a spouse or partner, or a temporary transfer to the representative.
+
+Q: Can I do it online or by post?
+A: Proving you're the authorised representative must be done in person. Notifying the death and lodging transfer forms can be done in person or by post to GPO Box 1644, Melbourne VIC 3001, with certified copies.
+
+Q: Is there a time limit?
+A: VicRoads' deceased estate transfer form says to return it within 90 days of becoming the authorised representative.
+
+
+## Transfer a WA vehicle licence (car registration) after a death
+URL: https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/
+
+In Western Australia, a deceased person's vehicle licence (registration) is transferred with a Declaration of Deceased Estate (Form E172) at a Department of Transport and Major Infrastructure (DTMI) service centre or regional agent, or by post. It can't be done online. You'll need an original or certified death certificate, the will or letters of administration, current licence papers if available, and proof of identity plus evidence of your authority. A transfer fee always applies; if the car goes to a beneficiary under the will, or an entitled relative where there's no will, only nominal duty is payable.
+
+Key facts:
+- Form E172, not online
+- Service centre, regional agent or post
+- Transfer fee always; nominal duty for beneficiaries
+- Unpaid fines can block the transfer
+
+Steps:
+1. Complete the Declaration of Deceased Estate (Form E172), giving the vehicle's details and the person it's going to.
+2. Gather an original or certified copy of the death certificate, an original or certified copy of the will or letters of administration, the current licence papers (if available), and proof of identity that meets DTMI requirements with evidence of your authority to act for the estate.
+3. Check whether you need probate. Transport WA says executors may need to apply to the Supreme Court of WA for a grant of probate, and supply a certified copy, but not always; it recommends independent legal advice.
+4. Multiple executors but only one acting? That person completes a general statutory declaration stating that probate or administration was granted to them alone, or that all executors or administrators agreed they can act alone.
+5. Lodge at a DTMI service centre or regional agent, or post to Driver and Vehicle Services, GPO Box R1290, Perth WA 6844. By post, include certified copies of the will and death certificate; DTMI doesn't return them.
+6. Pay the transfer fee. Duty is nominal if the transferee is a beneficiary of the will for that vehicle or, with no will (or a will that doesn't mention the vehicle), an entitled person under the Administration Act 1903. Otherwise full vehicle licence duty is generally payable.
+7. Optional (personalised) plates: to keep them with the car, the executor or seller completes form VL176 and the new holder pays a transfer fee. Otherwise return them and buy ordinary plates.
+8. Check for unpaid fines first. Unpaid infringement notices or court fines can suspend a vehicle licence or block a transfer.
+9. Driver's licence: Births, Deaths and Marriages WA periodically notifies DTMI, or you can show a certified death certificate at a service centre. The licence record is updated so no more mail is sent, and the next of kin or executor can surrender the licence card at any service centre or regional agent.
+
+Q: Can I transfer a deceased person's car online in WA?
+A: No. Transport WA says you can't transfer a vehicle licence from a deceased estate online. Use a DTMI service centre, a regional agent or the post.
+
+Q: What form do I need?
+A: The Declaration of Deceased Estate (Form E172), plus the death certificate, the will or letters of administration, licence papers if available, and proof of identity and authority.
+
+Q: Is stamp duty payable when inheriting a car in WA?
+A: A transfer fee is always payable. If the car goes to a beneficiary under the will, or to an entitled person where there's no will, only a nominal amount of duty is payable.
+
+Q: Who is an 'entitled person' if there's no will?
+A: Under the Administration Act 1903: a husband, wife, child, grandchild, parent, grandparent, brother, sister, child of a deceased brother or sister, uncle, aunt, or child of a deceased uncle or aunt. A de facto partner counts as a spouse if they lived together for at least 2 years immediately before the death.
+
+Q: Do I need probate to transfer a car in WA?
+A: Not always. Transport WA says executors may need a grant of probate, and recommends independent legal advice to check.
+
+Q: What if the person died overseas?
+A: DTMI accepts an original overseas death certificate. If it isn't entirely in English, it must be translated by a NAATI-certified translator or the Department of Home Affairs Free Translating Service.
+
+
+## Transfer a car registration after a death in South Australia
+URL: https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/
+
+In South Australia, Births, Deaths and Marriages tells Service SA about a death. A vehicle in joint names then transfers automatically to the surviving owner. Otherwise, the executor signs the registration details certificate completed in the new owner's name, and you take it with the will or other estate documents to a Service SA centre and pay a $33 transfer fee. Beneficiaries may get a full or partial stamp duty exemption with proof of entitlement and an exemption application. If the estate isn't finalised, the car can be registered to 'The Estate of [name]' for up to 12 months.
+
+Key facts:
+- Joint names: automatic transfer to the survivor
+- $33 transfer fee at a Service SA centre
+- Stamp duty exemption for beneficiaries (form MR4)
+- 'Estate of' registration for up to 12 months
+
+Steps:
+1. If Service SA hasn't been notified yet, bring a death certificate, a newspaper death notice or a letter from a solicitor.
+2. Joint owners: once Service SA knows of the death, the vehicle automatically transfers to the surviving owner.
+3. Otherwise, complete the registration details certificate in the new owner's name, signed by the executor.
+4. Visit a Service SA centre with the will or other estate documents and pay the $33 transfer fee.
+5. Claim any stamp duty exemption at the same time: bring proof of entitlement (for example the will or probate) and a completed Application for exemption from stamp duty (form MR4). RevenueSA says it may also ask for the will and a statement of assets and liabilities or, with no will, letters of administration and an explanation of how you're related.
+6. One beneficiary: a full exemption may be granted if the will confirms entitlement. Several beneficiaries: a partial exemption may apply, and registering the car to one of them needs a signed statement from the others giving up their interest.
+7. Estate not finalised but the car needs registering? The executor or administrator can register it to 'The Estate of [name of deceased]' for up to 12 months.
+8. Selling to someone who isn't a beneficiary: the executor signs the transfer form and no stamp duty exemption applies.
+9. Missed the exemption? RevenueSA accepts an application for a refund of stamp duty with the supporting information and a copy of the certificate of registration.
+
+Q: What happens to a jointly owned car when one owner dies in SA?
+A: Once Service SA is notified of the death (usually by Births, Deaths and Marriages), the vehicle automatically transfers to the surviving owner. If it hasn't been notified, you can request the transfer with a death certificate, newspaper death notice or solicitor's letter.
+
+Q: How much does it cost to transfer a deceased person's car in SA?
+A: Service SA lists a $33 transfer fee. Stamp duty may be fully or partly exempt for beneficiaries; a sale to anyone else gets no exemption.
+
+Q: Do beneficiaries pay stamp duty on an inherited car in SA?
+A: RevenueSA says a stamp duty exemption applies when the executor or administrator transfers a vehicle to a person entitled to it under the will or the rules of intestacy. Claim it with form MR4 when you lodge the transfer.
+
+Q: Can I register the car while the estate is being settled?
+A: Yes. The executor or administrator can register it in the name of 'The Estate of [name of deceased]' for up to 12 months.
+
+Q: Do I have to go to a Service SA centre?
+A: Service SA's deceased estate page tells you to visit a Service SA centre with the will or other estate documents and pay the fee.
+
+Q: What about trailers and caravans?
+A: Service SA says there's no stamp duty for trailers or caravans with a gross trailer mass of 4.5 tonnes or less.
+
+
+## What happens to a .au domain name when the owner dies?
+URL: https://afterkeep.github.io/guides/au-domain-name-after-death/
+
+A .au domain name is a licence, not property you own outright. Under auDA's Licensing Rules (rule 2.11.4), when an individual registrant dies, the executor of their estate becomes responsible for the licence as if they were the registrant, and must within a reasonable time either transfer it or cancel it, having regard to the person's wishes and the executor's legal obligations. The new holder must be eligible (including having an Australian presence), the request goes in writing to the registrar, and the licence must not have expired. A lapsed .au name can be renewed for 30 days after expiry; after that anyone can register it.
+
+Key facts:
+- A .au name is a licence, not property
+- Executor must transfer or cancel (rule 2.11.4)
+- New holder needs an Australian presence
+- 30-day renewal window after expiry
+
+Steps:
+1. Plan ahead: list each domain in your digital estate plan with the registrar (domain provider), the account login, the renewal date, and who should get it. Keep renewals paid well ahead.
+2. After a death, find the registrar of record. auDA's 'Manage your .au domain name' page links to a .au WHOIS lookup tool for this.
+3. Contact that registrar as the executor. auDA says domain operation issues go to your domain name provider; auDA itself handles rules, policies and complaints.
+4. Decide: transfer or cancel. Rule 2.11.4 requires the executor to do one or the other within a reasonable timeframe, having regard to the registrant's wishes.
+5. For a transfer, check the new holder qualifies. They must have an Australian presence (for example an Australian citizen or permanent resident, or an Australian company or ABN holder) and meet the eligibility rules for that namespace. An id.au name, for example, must belong to a person and match their name.
+6. Make the request in writing to the registrar while the licence is current. The new holder enters a new licence agreement, picks a licence period and pays the licence fee; the registrar must transfer it within two calendar days of the request.
+7. Watch the expiry date. A licence can be renewed from 90 days before expiry and up to 30 days after; if it isn't renewed within those 30 days, the name becomes available to the public on a first come, first served basis. A cancelled licence can't be transferred.
+8. Remember the rest of the site: hosting, email on the domain and website content are separate accounts and need their own instructions. See our WordPress.com and GitHub pages.
+
+Q: Do you own a .au domain name?
+A: No. auDA's rules define a licence as a non-exclusive, non-transferable, revocable licence to use a domain name; a registrant doesn't legally 'own' the name.
+
+Q: What happens to my .au domain when I die?
+A: Under auDA rule 2.11.4, your executor becomes responsible for it as if they were the registrant and must transfer or cancel it within a reasonable timeframe, having regard to your wishes.
+
+Q: Can my family inherit my .au domain?
+A: Yes, if they're eligible. The new holder must have an Australian presence and meet the eligibility criteria for that namespace, and the transfer is requested in writing through the registrar while the licence is current.
+
+Q: What if the domain expires before we deal with it?
+A: It can still be renewed within 30 calendar days after expiry. After that, auDA's rules say the name becomes available to the public on a first come, first served basis.
+
+Q: Who do I contact, auDA or the registrar?
+A: The registrar (domain name provider) of record, which you can find through auDA's .au WHOIS lookup. auDA handles rules, policies and complaints; its enquiry line is 1300 732 929 (8am–8pm AEST/AEDT, seven days).
+
+Q: Do these rules cover .com domains?
+A: No. auDA's rules apply to .au names. Other endings follow their registrar's terms, so check with that registrar.
+
+
 ## Bitwarden vs 1Password for emergency access
 URL: https://afterkeep.github.io/compare/bitwarden-vs-1password-emergency-access/
 
