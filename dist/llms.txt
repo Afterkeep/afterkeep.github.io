@@ -86,7 +86,7 @@
 - [Prisidio](https://afterkeep.github.io/tools/prisidio/): A family 'life readiness' vault with a Co-Owner and a Keyholder who can get the vault after a verified death, with identity checks via CLEAR.
 - [Casa](https://afterkeep.github.io/tools/casa/): A leading multisig self-custody service with inheritance included in every plan, covering bitcoin, ETH and stablecoins.
 - [Unchained](https://afterkeep.github.io/tools/unchained/): Collaborative-custody Bitcoin vaults (2-of-3 multisig) with inheritance planning. Strong for larger holdings.
-- [Vault12 Guard](https://afterkeep.github.io/tools/vault12/): Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a 48-hour owner veto window and Guardian approvals.
+- [Vault12 Guard](https://afterkeep.github.io/tools/vault12/): Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a waiting period (timelock) the owner can use to block the request, plus Guardian approvals.
 - [Ledger Recover](https://afterkeep.github.io/tools/ledger-recover/): An optional, ID-based seed backup for Ledger hardware wallets. Handy for recovery, but it's a trust trade-off and isn't primarily an inheritance tool.
 - [Proton Pass (Proton Emergency Access)](https://afterkeep.github.io/tools/proton-pass/): A solid privacy-first option: on any paid Proton plan you can name up to five emergency contacts who get access automatically after a wait time you choose, unless you deny the request.
 - [Bitkey](https://afterkeep.github.io/tools/bitkey/): A bitcoin-only 2-of-3 multisig wallet with built-in inheritance: your beneficiary starts a claim, and funds unlock only after a 6-month delay you can cancel.

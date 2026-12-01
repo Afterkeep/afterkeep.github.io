@@ -1,5 +1,5 @@
 {
- "reviewed_on": "2026-11-01",
+ "reviewed_on": "2026-12-01",
  "rows": {
   "vaults": [
    "Built-in emergency access",
@@ -88,31 +88,31 @@
    "facts": {
     "Built-in emergency access": [
      "✓ Yes",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "How a contact gets in": [
      "Logs in after the access delay you set",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Wait time": [
      "Optional delay, up to 3 months",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Access levels": [
      "Account access",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Contact needs an account?": [
      "Yes, a Keeper account",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Max contacts": [
      "Up to 5",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Plan required": [
      "Consumer accounts only",
-     "https://docs.keeper.io/en/user-guides/emergency-access"
+     "https://docs.keeper.io/user-guides/emergency-access"
     ],
     "Price band": [
      "Paid, 30-day free trial",
@@ -244,8 +244,8 @@
      "https://support.1password.com/recovery/"
     ],
     "Price band": [
-     "Check official pricing",
-     null
+     "Paid only; 14-day free trial; Individual US$3.99/mo, Families US$5.99/mo billed yearly",
+     "https://1password.com/pricing/personal"
     ]
    },
    "affiliate_url": ""
@@ -442,8 +442,8 @@
      "https://vault12.com/product/inheritance/"
     ],
     "Waiting / verification period": [
-     "Not stated on this page",
-     null
+     "Owner-configured timelock (two days in Vault12's example); owner can block the request, then Guardians must confirm",
+     "https://vault12.com/help/claiming-inheritance/"
     ],
     "Supported assets": [
      "Seed phrases and private keys for any wallet",
@@ -466,11 +466,11 @@
    "facts": {
     "Custody model": [
      "Backup of a Ledger wallet's recovery phrase",
-     "https://www.ledger.com/ledger-recover"
+     "https://shop.ledger.com/pages/ledger-recover"
     ],
     "How heirs get access": [
      "Built for owner recovery via identity",
-     "https://www.ledger.com/ledger-recover"
+     "https://shop.ledger.com/pages/ledger-recover"
     ],
     "Waiting / verification period": [
      "Not stated",
@@ -478,11 +478,11 @@
     ],
     "Supported assets": [
      "Ledger wallets",
-     "https://www.ledger.com/ledger-recover"
+     "https://shop.ledger.com/pages/ledger-recover"
     ],
     "Price": [
-     "Subscription",
-     "https://www.ledger.com/ledger-recover"
+     "Subscription; one-month free trial",
+     "https://shop.ledger.com/pages/ledger-recover"
     ]
    },
    "affiliate_url": ""
@@ -497,11 +497,11 @@
    "facts": {
     "Creates a will or trust": [
      "✓ Will and trust",
-     "https://trustandwill.com/pricing"
+     "https://trustandwill.com/compare"
     ],
     "Countries supported": [
      "United States",
-     "https://trustandwill.com/pricing"
+     "https://trustandwill.com/compare"
     ],
     "Digital asset inventory": [
      "Not stated",
@@ -509,11 +509,11 @@
     ],
     "Document vault / sharing": [
      "Digital Vault with membership",
-     "https://trustandwill.com/pricing"
+     "https://trustandwill.com/compare"
     ],
     "Price model": [
      "Will from US$199; Trust from US$499; membership US$49/yr",
-     "https://trustandwill.com/pricing"
+     "https://trustandwill.com/compare"
     ]
    },
    "affiliate_url": ""
@@ -668,7 +668,7 @@
     ],
     "Price": [
      "Free DIY wallets; inheritance plan (Honey Badger) 480/year",
-     "https://nunchuk.io/pricing"
+     "https://nunchuk.io/individuals"
     ]
    },
    "affiliate_url": ""
@@ -683,23 +683,23 @@
    "facts": {
     "Custody model": [
      "Self-custody; no third party holds your keys",
-     "https://wizardsardine.com/liana/"
+     "https://lianawallet.com/"
     ],
     "How heirs get access": [
      "Time-based recovery path to a family member or trusted contact",
-     "https://wizardsardine.com/liana/wallet"
+     "https://lianawallet.com/community/"
     ],
     "Waiting / verification period": [
      "Timelock you configure",
-     "https://wizardsardine.com/liana/wallet"
+     "https://lianawallet.com/community/"
     ],
     "Supported assets": [
      "Bitcoin",
-     "https://wizardsardine.com/liana/"
+     "https://lianawallet.com/"
     ],
     "Price": [
      "Liana Wallet free and open source; Liana Business paid",
-     "https://wizardsardine.com/liana/"
+     "https://lianawallet.com/"
     ]
    },
    "affiliate_url": ""

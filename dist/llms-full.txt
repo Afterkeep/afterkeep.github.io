@@ -1,6 +1,6 @@
 # Afterkeep: full content
 
-> General information, not legal advice. Facts last re-checked against official sources on 1 Nov 2026 (each page shows its own review date).
+> General information, not legal advice. Facts last re-checked against official sources on 1 Dec 2026 (each page shows its own review date).
 
 ## Bitwarden (tool review)
 URL: https://afterkeep.github.io/tools/bitwarden/
@@ -41,14 +41,14 @@ Excellent password manager, but it has no automatic emergency-access feature. Le
 
 Key facts:
 - Category: Vaults & password managers
-- Pricing: Paid plans only (free trial). Check current pricing.
+- Pricing: Paid plans only, with a 14-day free trial. Individual US$3.99/month and Families US$5.99/month, billed yearly (regular prices, checked 1 Dec 2026). Check current pricing.
 - Best for: Families who will store the Emergency Kit with their will and use a Families plan, where an organiser can help recover members' accounts.
 - Printable Emergency Kit with your sign-in details and Secret Key
 - Families plan lets organisers recover family members' accounts
 - Pros: Printable Emergency Kit with your sign-in details and Secret Key; Families plan lets organisers recover family members' accounts; Strong security model and polished apps
 - Cons: No time-delayed emergency contact feature; The Emergency Kit has to be stored securely and kept current; No free tier
 
-Sources: https://support.1password.com/emergency-kit/
+Sources: https://support.1password.com/emergency-kit/, https://1password.com/pricing/personal
 
 Q: Is 1Password good for digital legacy planning?
 A: Excellent password manager, but it has no automatic emergency-access feature. Legacy planning relies on the Emergency Kit and family account recovery.
@@ -57,7 +57,7 @@ Q: Who is 1Password best for?
 A: Families who will store the Emergency Kit with their will and use a Families plan, where an organiser can help recover members' accounts.
 
 Q: How much does 1Password cost?
-A: Paid plans only (free trial). Check current pricing.
+A: Paid plans only, with a 14-day free trial. Individual US$3.99/month and Families US$5.99/month, billed yearly (regular prices, checked 1 Dec 2026). Check current pricing.
 
 Q: What are the downsides of 1Password?
 A: No time-delayed emergency contact feature; The Emergency Kit has to be stored securely and kept current; No free tier.
@@ -80,7 +80,7 @@ Key facts:
 - Pros: Up to 5 emergency contacts, each with an optional access delay of up to 3 months; Mature apps on every platform; Extra add-ons for secure file storage
 - Cons: Add-ons can increase the total cost; Contacts need a Keeper account to accept access; Emergency Access is for consumer accounts only, not business accounts
 
-Sources: https://docs.keeper.io/en/user-guides/emergency-access
+Sources: https://docs.keeper.io/user-guides/emergency-access
 
 Q: Is Keeper good for digital legacy planning?
 A: A solid choice with built-in Emergency Access: name trusted contacts who can request your vault after a wait period.
@@ -368,7 +368,7 @@ Key facts:
 - Pros: Multisig removes the single point of failure; Inheritance included at no extra cost; recipients only need an email; Six-month verification period after a claim, so the owner can cancel a false claim
 - Cons: Ongoing membership cost; Heirs still need some setup and guidance
 
-Sources: https://casa.io
+Sources: https://casa.io, https://casa.io/pricing
 
 Q: Is Casa good for digital legacy planning?
 A: A leading multisig self-custody service with inheritance included in every plan, covering bitcoin, ETH and stablecoins.
@@ -421,7 +421,7 @@ A: Alternatives in the same category include Casa, Vault12 Guard, Ledger Recover
 ## Vault12 Guard (tool review)
 URL: https://afterkeep.github.io/tools/vault12/
 
-Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a 48-hour owner veto window and Guardian approvals. Best for: Self-custody users with many wallets who don't want a seed phrase stored in one place.
+Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a waiting period (timelock) the owner can use to block the request, plus Guardian approvals. Best for: Self-custody users with many wallets who don't want a seed phrase stored in one place.
 
 Key facts:
 - Category: Crypto inheritance
@@ -432,10 +432,10 @@ Key facts:
 - Pros: Works with any blockchain and wallet; Guardians hold encrypted shards, not the full seed; Nothing stored on Vault12 servers or in the cloud
 - Cons: Guardians must install the app and stay reachable; Social-recovery setups need regular health checks
 
-Sources: https://vault12.com/product/inheritance/
+Sources: https://vault12.com/product/inheritance/, https://vault12.com/help/claiming-inheritance/
 
 Q: Is Vault12 Guard good for digital legacy planning?
-A: Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a 48-hour owner veto window and Guardian approvals.
+A: Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a waiting period (timelock) the owner can use to block the request, plus Guardian approvals.
 
 Q: Who is Vault12 Guard best for?
 A: Self-custody users with many wallets who don't want a seed phrase stored in one place.
@@ -457,14 +457,14 @@ An optional, ID-based seed backup for Ledger hardware wallets. Handy for recover
 
 Key facts:
 - Category: Crypto inheritance
-- Pricing: Paid subscription (Ledger has advertised $9.99/month). Check current pricing.
+- Pricing: Paid subscription with a one-month free trial; Ledger also sells device bundles that include 1 year of Recover. Monthly renewals are charged in euros. Check current pricing.
 - Best for: Ledger owners worried about losing their seed phrase who accept ID verification.
 - Encrypted seed split across three companies
 - Recover with ID on a new Ledger device
 - Pros: Encrypted seed split across three companies; Recover with ID on a new Ledger device; A trusted-contact option is sold on Ledger's store
 - Cons: Requires government ID verification; Controversial with self-custody purists; Availability depends on the country your ID was issued in
 
-Sources: https://www.ledger.com/ledger-recover
+Sources: https://shop.ledger.com/pages/ledger-recover
 
 Q: Is Ledger Recover good for digital legacy planning?
 A: An optional, ID-based seed backup for Ledger hardware wallets. Handy for recovery, but it's a trust trade-off and isn't primarily an inheritance tool.
@@ -473,7 +473,7 @@ Q: Who is Ledger Recover best for?
 A: Ledger owners worried about losing their seed phrase who accept ID verification.
 
 Q: How much does Ledger Recover cost?
-A: Paid subscription (Ledger has advertised $9.99/month). Check current pricing.
+A: Paid subscription with a one-month free trial; Ledger also sells device bundles that include 1 year of Recover. Monthly renewals are charged in euros. Check current pricing.
 
 Q: What are the downsides of Ledger Recover?
 A: Requires government ID verification; Controversial with self-custody purists; Availability depends on the country your ID was issued in.
@@ -521,7 +521,7 @@ A bitcoin-only 2-of-3 multisig wallet with built-in inheritance: your beneficiar
 
 Key facts:
 - Category: Crypto inheritance
-- Pricing: Hardware listed at A$400 on bitkey.world for Australia (checked 1 Nov 2026). Check current pricing.
+- Pricing: Hardware listed at A$400 on bitkey.world for Australia (checked 1 Dec 2026). Check current pricing.
 - Best for: Bitcoin holders who want simple self-custody with inheritance built in.
 - Built-in inheritance with a 6-month security delay
 - You get alerts and can cancel a claim
@@ -537,7 +537,7 @@ Q: Who is Bitkey best for?
 A: Bitcoin holders who want simple self-custody with inheritance built in.
 
 Q: How much does Bitkey cost?
-A: Hardware listed at A$400 on bitkey.world for Australia (checked 1 Nov 2026). Check current pricing.
+A: Hardware listed at A$400 on bitkey.world for Australia (checked 1 Dec 2026). Check current pricing.
 
 Q: What are the downsides of Bitkey?
 A: Bitcoin only; Beneficiary needs their own Bitkey device; Bitkey says a beneficiary isn't automatically the legal owner; your will may take precedence.
@@ -560,7 +560,7 @@ Key facts:
 - Pros: On-chain or off-chain timelock; Beneficiary can claim without Nunchuk's involvement; No KYC required
 - Cons: Inheritance needs a paid plan; Bitcoin only; Setup is more technical than a custodial service
 
-Sources: https://nunchuk.io/inheritance, https://nunchuk.io/pricing
+Sources: https://nunchuk.io/inheritance, https://nunchuk.io/individuals
 
 Q: Is Nunchuk good for digital legacy planning?
 A: A non-custodial bitcoin inheritance platform: Nunchuk holds one key it can't use alone, and a timelock unlocks funds for your beneficiary on the date you set.
@@ -592,7 +592,7 @@ Key facts:
 - Pros: Free and open source; Time-based recovery path for heirs; No third party holds your keys
 - Cons: DIY setup with community support only (free edition); Bitcoin only; Heirs must follow the recovery path themselves
 
-Sources: https://wizardsardine.com/liana/, https://wizardsardine.com/liana/wallet
+Sources: https://lianawallet.com/, https://lianawallet.com/community/
 
 Q: Is Liana good for digital legacy planning?
 A: A free, open-source bitcoin wallet from Wizardsardine with time-based recovery paths, so a family member or trusted contact can access funds if something happens to you.
@@ -1865,7 +1865,7 @@ What can't be recovered:
 - Wallet balances and in-game currency
 - Cloud saves if the account is closed
 
-Sources: https://store.steampowered.com/subscriber_agreement/, https://legal.epicgames.com/epicgames/tos, https://www.playstation.com/en-au/legal/psn-terms-of-service/, https://www.microsoft.com/en-au/servicesagreement, https://support.microsoft.com/en-us/account-billing/accessing-outlook-com-onedrive-and-other-microsoft-services-when-someone-has-died-ebbd2860-917e-4b39-9913-212362da6b2f
+Sources: https://store.steampowered.com/subscriber_agreement/, https://legal.epicgames.com/epicgames/tos, https://www.playstation.com/en-au/legal/terms-of-service/, https://www.microsoft.com/en-au/servicesagreement, https://support.microsoft.com/en-us/account-billing/accessing-outlook-com-onedrive-and-other-microsoft-services-when-someone-has-died-ebbd2860-917e-4b39-9913-212362da6b2f
 
 Q: What happens to my game libraries (Steam, GOG, Epic, PlayStation, Xbox) when I die?
 A: In most cases your digital games can't be passed on. Steam, Epic, PlayStation and Xbox license games to you personally and say the licence isn't transferable. Family can usually only stop charges or close the account. Write down what you own, and keep saves or mods backed up separately.
@@ -1944,7 +1944,7 @@ Q: Is Unchained a good choice?
 A: Collaborative-custody Bitcoin vaults (2-of-3 multisig) with inheritance planning. Strong for larger holdings.
 
 Q: Is Vault12 Guard a good choice?
-A: Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a 48-hour owner veto window and Guardian approvals.
+A: Backs up seed phrases using trusted 'Guardians' and lets you name a beneficiary who can inherit after a waiting period (timelock) the owner can use to block the request, plus Guardian approvals.
 
 Q: Is Ledger Recover a good choice?
 A: An optional, ID-based seed backup for Ledger hardware wallets. Handy for recovery, but it's a trust trade-off and isn't primarily an inheritance tool.
@@ -1993,9 +1993,9 @@ Steps:
 1. Go to takeout.google.com and sign in.
 2. Leave everything ticked, or 'Deselect all' and pick products such as Google Photos, Mail and Drive.
 3. Click 'Next step' and choose a destination: download link by email, or add to Drive, Dropbox, OneDrive or Box.
-4. Choose 'Export once' or 'Export every 2 months for 1 year'.
+4. Choose the export type: a one-time archive or scheduled (recurring) exports.
 5. Choose file type (.zip or .tgz) and maximum archive size (larger sizes mean fewer files).
-6. Click 'Create export'. Large libraries can take hours or days; Google emails you when it's ready.
+6. Click 'Create export'. Google says it can take from a few minutes to a few days (most people get the link the same day) and emails you a link when it's ready.
 7. Download the archives before the links expire and store them on an external drive plus a second location.
 8. Record where the backup lives in your digital estate checklist.
 
@@ -2938,7 +2938,7 @@ For emergency access, Bitwarden wins. Its built-in Emergency Access lets trusted
 Key facts:
 - Verdict: Choose Bitwarden if you want a tested, automatic emergency-access process.
 - Bitwarden: Free plan available; Emergency Access requires Premium or a paid Families/Teams/Enterprise plan. Check current pricing.
-- 1Password: Paid plans only (free trial). Check current pricing.
+- 1Password: Paid plans only, with a 14-day free trial. Individual US$3.99/month and Families US$5.99/month, billed yearly (regular prices, checked 1 Dec 2026). Check current pricing.
 
 Verdict: Choose Bitwarden if you want a tested, automatic emergency-access process. Choose 1Password only if you'll store the Emergency Kit safely (with your account password written in) and use a Families plan with two organisers.
 - Built-in emergency access: Bitwarden: Yes: trusted contacts request access | 1Password: No
@@ -3044,13 +3044,13 @@ A: Google can delete personal accounts inactive for 2 years, and Apple generally
 ## Bitwarden vs 1Password vs Keeper for emergency access
 URL: https://afterkeep.github.io/compare/bitwarden-vs-1password-vs-keeper-emergency-access/
 
-Bitwarden and Keeper both have built-in emergency access; 1Password doesn't. Bitwarden lets trusted contacts request View or Takeover access after a wait time you set, with Premium listed at US$19.80 a year (checked 1 Nov 2026). Keeper allows up to 5 contacts with an optional delay of up to 3 months. 1Password relies on a printed Emergency Kit.
+Bitwarden and Keeper both have built-in emergency access; 1Password doesn't. Bitwarden lets trusted contacts request View or Takeover access after a wait time you set, with Premium listed at US$19.80 a year (checked 1 Dec 2026). Keeper allows up to 5 contacts with an optional delay of up to 3 months. 1Password relies on a printed Emergency Kit.
 
 Q: Which has the best emergency access: Bitwarden, 1Password or Keeper?
 A: Bitwarden, for most people: built-in requests, View or Takeover access, and a wait time you control. Keeper is a strong alternative. 1Password has no built-in emergency access.
 
 Q: How much does Bitwarden Premium cost?
-A: Bitwarden's pricing page lists Premium at US$19.80 a year (checked 1 Nov 2026).
+A: Bitwarden's pricing page lists Premium at US$19.80 a year (checked 1 Dec 2026).
 
 Q: How many emergency contacts can I have?
 A: Bitwarden: no limit stated. Keeper: up to 5. 1Password: anyone you give your Emergency Kit to.
