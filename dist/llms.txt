@@ -42,6 +42,11 @@
 - How do I transfer a deceased person's car in WA? Form E172 with the death certificate, the will or letters of administration and ID, at a DTMI centre, regional agent or by post (not online). Transfer fee; nominal duty for beneficiaries. [https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/](https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/)
 - How do I transfer a car registration after a death in SA? Joint names transfer automatically. Otherwise the executor signs the registration certificate; $33 fee at Service SA; beneficiaries can claim a stamp duty exemption (MR4). [https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/](https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/)
 - What happens to a .au domain name when the owner dies? Under auDA rule 2.11.4 the executor becomes responsible and must transfer it to an eligible person or cancel it. Renew within 30 days of expiry or it's released. [https://afterkeep.github.io/guides/au-domain-name-after-death/](https://afterkeep.github.io/guides/au-domain-name-after-death/)
+- How do I transfer a car registration after a death in the ACT? A beneficiary, executor or administrator goes to an Access Canberra Service Centre with ID, the death certificate, the will and two forms. It's free and duty-exempt. [https://afterkeep.github.io/guides/vehicle-registration-after-death-act/](https://afterkeep.github.io/guides/vehicle-registration-after-death-act/)
+- How do I transfer a deceased person's car in Tasmania? At Service Tasmania with the transfer form and an SRO statutory declaration. Beneficiaries are exempt from duty; a beneficiary who was a joint operator also pays no transfer fee. [https://afterkeep.github.io/guides/vehicle-registration-after-death-tasmania/](https://afterkeep.github.io/guides/vehicle-registration-after-death-tasmania/)
+- How do I transfer a deceased person's car in the NT? Joint owner: give MVR the death certificate. Otherwise lodge an R11 with the will or Public Trustee/administrator letter; probate only if the car is worth $20,000+. [https://afterkeep.github.io/guides/vehicle-registration-after-death-northern-territory/](https://afterkeep.github.io/guides/vehicle-registration-after-death-northern-territory/)
+- Do you pay capital gains tax on inherited crypto in Australia? Generally not on inheriting. The beneficiary takes the deceased's cost base and pays CGT when they later sell or swap; the holding period carries over for the discount. [https://afterkeep.github.io/guides/crypto-tax-deceased-estate-australia/](https://afterkeep.github.io/guides/crypto-tax-deceased-estate-australia/)
+- What happens to a Swyftx account when someone dies? An executor, next of kin, solicitor or beneficiary claims it via Swyftx's Estates request form with certified ID, death certificate and will; contact estates@swyftx.com. [https://afterkeep.github.io/platforms/swyftx/](https://afterkeep.github.io/platforms/swyftx/)
 
 ## Platforms
 - [What happens to my Google / Gmail when I die?](https://afterkeep.github.io/platforms/google-gmail/): Google never hands over passwords. If you set up Inactive Account Manager, up to 10 people you chose can download the data you picked once y
@@ -70,6 +75,7 @@
 - [What happens to my GitHub when I die?](https://afterkeep.github.io/platforms/github/): GitHub says it can work with an authorised person to decide what happens to a deceased user's account content. Next of kin, a pre-designated
 - [What happens to my Proton Mail when I die?](https://afterkeep.github.io/platforms/proton-mail/): Proton's built-in route is Emergency Access, which you set up in advance. On any paid Proton plan you can choose up to five emergency contac
 - [What happens to my WordPress.com when I die?](https://afterkeep.github.io/platforms/wordpress-com/): WordPress.com says it helps the family or estate decide what happens to a deceased owner's site. Email passwordhelp@wordpress.com with the o
+- [What happens to my Swyftx when I die?](https://afterkeep.github.io/platforms/swyftx/): Swyftx, an Australian crypto exchange, returns a deceased customer's assets only to an authorised person: a solicitor, executor, next of kin
 - [What happens to my game libraries (Steam, GOG, Epic, PlayStation, Xbox) when I die?](https://afterkeep.github.io/platforms/game-libraries/): In most cases your digital games can't be passed on. Steam, Epic, PlayStation and Xbox license games to you personally and say the licence i
 
 ## Tools
@@ -134,6 +140,10 @@
 - [Transfer a WA vehicle licence (car registration) after a death](https://afterkeep.github.io/guides/vehicle-licence-after-death-western-australia/)
 - [Transfer a car registration after a death in South Australia](https://afterkeep.github.io/guides/vehicle-registration-after-death-south-australia/)
 - [What happens to a .au domain name when the owner dies?](https://afterkeep.github.io/guides/au-domain-name-after-death/)
+- [Transfer or cancel an ACT car registration after a death](https://afterkeep.github.io/guides/vehicle-registration-after-death-act/)
+- [Transfer a Tasmanian car registration after a death](https://afterkeep.github.io/guides/vehicle-registration-after-death-tasmania/)
+- [Transfer a Northern Territory car registration after a death](https://afterkeep.github.io/guides/vehicle-registration-after-death-northern-territory/)
+- [Inherited crypto and capital gains tax in Australia](https://afterkeep.github.io/guides/crypto-tax-deceased-estate-australia/)
 
 ## Full text
 - [llms-full.txt](https://afterkeep.github.io/llms-full.txt): every answer, key fact and FAQ in plain text

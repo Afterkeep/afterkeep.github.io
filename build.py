@@ -60,6 +60,7 @@ import pack7; pack7.pre(enrich,growth,pack2)
 import pack8; pack8.pre(enrich,growth,pack2)
 import pack9; pack9.pre(enrich,growth,pack2)
 import pack10; pack10.pre(enrich,growth,pack2,TOOLS)
+import pack11; pack11.pre(enrich,growth,pack2)
 for p in PLATFORMS:
     e=enrich.P.get(p["slug"],{}); p.update(e)
     if p["slug"]=="microsoft-outlook":

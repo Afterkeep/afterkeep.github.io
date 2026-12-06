@@ -1139,7 +1139,7 @@ Key facts:
 
 Documents heirs need:
 - Official death certificate
-- Probate, Letters Testamentary, Letters of Administration, or a small estate affidavit where accepted
+- Probate, Letters Testamentary, Letters of Administration, Affidavit for Collection, or Small Estate Affidavit
 - Current government photo ID of the person named in those documents
 - A signed letter directing transfer to a named Coinbase account and email
 
@@ -1848,6 +1848,50 @@ Q: Do I need a lawyer's document to transfer the site?
 A: Not necessarily. WordPress.com accepts either a legal document stating your authority to act for the deceased, or a signed, notarized statement with the details it lists, alongside a copy of the death certificate.
 
 
+## What happens to my Swyftx when I die?
+URL: https://afterkeep.github.io/platforms/swyftx/
+
+Swyftx, an Australian crypto exchange, returns a deceased customer's assets only to an authorised person: a solicitor, executor, next of kin or beneficiary deemed by a court or by Swyftx to be responsible for the estate. Anyone can report the death, but the claim goes through Swyftx's online Estates request form with 100 points of certified ID for the claimant, documents such as a certified death certificate and will (and in some cases probate, letters of administration or a power of attorney), and the account holder's full name, date of birth and mobile number. Swyftx follows up by email.
+
+Key facts:
+- Claim via the online Estates request form
+- Contact: estates@swyftx.com or live chat
+- 100 points of certified ID for the claimant
+- No beneficiary nomination setting described
+
+Documents heirs need:
+- 100 points of certified ID for the claimant
+- Certified copy of the death certificate
+- Certified copy of the will
+- In some cases: power of attorney, grant of probate or letters of administration
+- Account holder's full name, date of birth and mobile number
+
+What can't be recovered:
+- Crypto moved off Swyftx into a self-custody wallet: Swyftx can't return it, and nobody can move it without the wallet's keys or seed phrase
+
+Timeline: Swyftx publishes no processing time; it says it will contact you by email if anything else is needed.
+
+Sources: https://support.swyftx.com/en/articles/11739748-claiming-an-inherited-account-deceased-estate, https://swyftxforms.formstack.com/forms/deceased_estate, https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/inherited-assets-and-capital-gains-tax/how-cgt-applies-to-inherited-assets
+
+Q: What happens to my Swyftx when I die?
+A: Swyftx, an Australian crypto exchange, returns a deceased customer's assets only to an authorised person: a solicitor, executor, next of kin or beneficiary deemed by a court or by Swyftx to be responsible for the estate. Anyone can report the death, but the claim goes through Swyftx's online Estates request form with 100 points of certified ID for the claimant, documents such as a certified death certificate and will (and in some cases probate, letters of administration or a power of attorney), and the account holder's full name, date of birth and mobile number. Swyftx follows up by email.
+
+Q: What happens to my Swyftx account when I die?
+A: Your executor, next of kin, solicitor or beneficiary can claim it through Swyftx's Estates request form. Swyftx only gives account information to people it or a court deems responsible for the estate.
+
+Q: What documents does Swyftx need for a deceased estate?
+A: 100 points of certified ID for the claimant, a certified death certificate and will, and in some cases a power of attorney, probate or letters of administration, plus the account holder's full name, date of birth and mobile number.
+
+Q: Do I need probate to claim a Swyftx account?
+A: Only in some cases, according to Swyftx. It asks for a grant of probate or letters of administration 'in some cases' and says to submit as much documentation as you can.
+
+Q: How do I contact Swyftx about a deceased account?
+A: Use the Estates request form linked from Swyftx's support article, the live chat, or email estates@swyftx.com.
+
+Q: Do I pay tax when I inherit crypto from Swyftx?
+A: Generally not when it passes to you; tax can apply when you later sell or swap it. See our guide to inherited crypto and capital gains tax in Australia.
+
+
 ## What happens to my game libraries (Steam, GOG, Epic, PlayStation, Xbox) when I die?
 URL: https://afterkeep.github.io/platforms/game-libraries/
 
@@ -2473,14 +2517,14 @@ A: Usually the authorised legal personal representative, meaning the executor or
 Q: Can I lodge a deceased person's tax return on myTax or myGov?
 A: No. The ATO says myTax and myGov can only be used by the account holder for their own return, so a date of death return uses the paper tax return for individuals, even to claim a franking credit refund. A tax agent appointed by the executor or administrator can lodge online.
 
-Q: What period does the final tax return cover?
-A: From 1 July of the income year the person died up to the date of death. In the ATO's example, someone who died on 4 March 2026 has a return covering 1 July 2025 to 4 March 2026.
-
 Q: Who receives a tax refund for a deceased person?
 A: The ATO releases any refund or franking credits to the authorised legal personal representative. If there isn't one, it decides whether it can release them, taking into account the will or, if there's no will, the rules of succession.
 
 Q: What happens to a HELP debt when someone dies?
 A: Study and training loan repayments are assessed automatically. If income in the final return is above the minimum repayment threshold, the assessment includes a final repayment; after that, any remaining debt is cancelled.
+
+Q: Does a date of death return include capital gains, and what happens to unused losses?
+A: It includes capital gains and losses from CGT events before the death, and any CGT triggered at death when an asset passes to a foreign resident, charity or super fund. The deceased's tax and capital losses can't be carried forward to the estate; any not used in this return lapse.
 
 
 ## How to get a death certificate in Australia (Qld, NSW and Victoria)
@@ -2928,6 +2972,165 @@ A: The registrar (domain name provider) of record, which you can find through au
 
 Q: Do these rules cover .com domains?
 A: No. auDA's rules apply to .au names. Other endings follow their registrar's terms, so check with that registrar.
+
+
+## Transfer or cancel an ACT car registration after a death
+URL: https://afterkeep.github.io/guides/vehicle-registration-after-death-act/
+
+In the ACT, only a beneficiary, executor or administrator can transfer or cancel a deceased person's vehicle registration, in person at an Access Canberra Service Centre. Access Canberra says these transactions are free and exempt from motor vehicle duty (a pro rata catch-up fee applies only if the deceased had a registration concession the new operator doesn't). Bring your ACT driver licence or full proof of identity, the original or certified death certificate, the will (if there is one), the 'Application to transfer vehicle registration' form and the 'Application for duty exemption for a motor vehicle' form.
+
+Key facts:
+- Free and duty-exempt
+- Beneficiary, executor or administrator only
+- In person at a Service Centre
+- Pro-rata refund if cancelled
+
+Steps:
+1. Work out who can act. Access Canberra only accepts a transfer or cancellation request from a beneficiary, executor or administrator of the estate.
+2. Jointly registered car: if two people are registered operators and one has died, the registration can go to the other person. They visit a Service Centre with their ACT driver licence or full proof of identity, the original or certified copy of the death certificate (overseas certificates included), and both forms. Renewal notices stop if the primary operator is recorded as deceased, until the transfer is done.
+3. Car left in a will: bring your ACT licence or full proof of identity, the original or certified copy of the death certificate and of the will, plus both forms. If the will names several beneficiaries, add a letter from all the other beneficiaries saying you can have the vehicle; if it names several executors, add a letter from the other executors.
+4. No will: the next of kin or administrator brings ID, the death certificate, both forms, and either letters of administration from the Supreme Court or Access Canberra's statutory declaration, which must include the wording Access Canberra sets out (that no will is known and you're entitled as next of kin). Access Canberra may still ask for letters of administration or probate if your entitlement isn't clear.
+5. Public Trustee is administrator: the beneficiary brings ID, a letter on Public Trustee letterhead saying who the vehicle goes to, and both forms.
+6. Inspections: none is needed for a vehicle currently registered in the ACT (or unregistered for less than 12 months), and no vehicle identity inspection unless it's a written-off vehicle or an authorised examiner directs it.
+7. Not keeping the car? Cancel as part of the same process: bring ID, the death certificate and the will, surrender the number plates (or a statutory declaration if they're lost, stolen or destroyed) and complete the 'Application to cancel vehicle registration' form. You may get a pro-rata refund of the registration and Motor Accident Injuries (MAI) insurance fees.
+8. Selling it? Access Canberra suggests transferring it into the beneficiary's name first. If it's sold in the deceased's name, the buyer needs proof of purchase, the death certificate and the will, and pays the usual transfer fees and duty.
+
+Q: What happens to car registration when someone dies in the ACT?
+A: It must be transferred to someone else or cancelled. Only a beneficiary, executor or administrator can ask Access Canberra to do this, in person at a Service Centre.
+
+Q: Is there a fee to transfer a deceased person's car in the ACT?
+A: No. Access Canberra says these transactions are free and exempt from motor vehicle duty. A pro rata catch-up fee applies only if the deceased had a registration concession that the new operator doesn't have.
+
+Q: Do I need probate to transfer a car in the ACT?
+A: Not always. With a will, Access Canberra asks for the original or certified will and death certificate. With no will, next of kin can use a statutory declaration instead of letters of administration, though Access Canberra may ask for a grant if entitlement isn't clear.
+
+Q: Does the car need an inspection?
+A: Not if it's currently ACT-registered or has been unregistered for less than 12 months, and not a vehicle identity inspection unless it's a written-off vehicle or an examiner directs it.
+
+Q: Can I do it online?
+A: No. Access Canberra's deceased estates page asks applicants to visit an Access Canberra Service Centre, and the transfer form says it must be submitted in person.
+
+Q: Can the estate get a refund if we cancel the registration?
+A: Possibly. Access Canberra says you may receive a pro-rata refund of the registration and MAI insurance fees when you cancel and surrender the plates.
+
+
+## Transfer a Tasmanian car registration after a death
+URL: https://afterkeep.github.io/guides/vehicle-registration-after-death-tasmania/
+
+In Tasmania you transfer a deceased person's vehicle registration at Service Tasmania with the usual transfer documents (the MR1 on the back of the registration certificate or form MR116), plus a State Revenue Office statutory declaration if you're claiming the deceased estate duty exemption. A beneficiary under the will who was a joint registered operator and owner pays no transfer fee and no duty; other beneficiaries pay the transfer fee but are exempt from duty. The executor can claim the exemption even before probate is granted. If no beneficiary takes the vehicle, the Registrar can suspend or cancel the registration.
+
+Key facts:
+- Duty exemption for estate beneficiaries
+- Joint operator beneficiary: no transfer fee
+- Executor can claim before probate
+- Transfer at Service Tasmania
+
+Steps:
+1. Check how the car was registered. If it was owned and registered jointly, the surviving owner(s) sign the transfer application with the SRO's 'Motor vehicle transfer to joint owners exemption' statutory declaration; the estate doesn't need an official personal representative for this.
+2. Not jointly registered, and there's a will: the executor named in the will signs the transfer application into the beneficiary's name, with the SRO's executor statutory declaration and a copy of the last known will. The SRO says this exemption can apply even where probate hasn't been granted.
+3. Not jointly registered, with a personal representative: someone holding probate (with the will), letters of administration, or a Public Trustee certificate of administration or election signs the transfer to the beneficiary under the will or the person entitled under the Intestacy Act 2010, with the personal representative statutory declaration.
+4. Go to Service Tasmania with a Tasmanian driver licence or evidence of identity, the transfer application (MR1 on the back of the registration certificate, or MR116) and the duty exemption declaration. Service Tasmania staff check the declaration and tell you whether you qualify.
+5. Fees: Transport Tasmania's table says a beneficiary under the will who was a joint registered operator and owner is exempt from both the transfer fee and duty; a beneficiary who wasn't a joint operator pays the transfer fee but is exempt from duty.
+6. No exemption, or a sale to someone outside the estate? Transport Tasmania says you need the documents for a general transfer, and the usual transfer fee and duty apply. General transfers must be done within 14 days of acquiring the vehicle.
+7. If no beneficiary wants the vehicle, Transport Tasmania says the Registrar of Motor Vehicles may suspend or cancel the registration.
+
+Q: What happens to car registration when someone dies in Tasmania?
+A: It's transferred to the surviving joint owner or the beneficiary at Service Tasmania. If no beneficiary takes responsibility, the Registrar of Motor Vehicles may suspend or cancel it.
+
+Q: Do beneficiaries pay stamp duty on an inherited car in Tasmania?
+A: No, if they qualify. The Duties Act 2001 lets a vehicle be transferred to a beneficiary of a deceased estate without duty; you lodge the State Revenue Office statutory declaration with the transfer.
+
+Q: Is there a transfer fee?
+A: It depends. A will beneficiary who was a joint registered operator and owner with the deceased pays no transfer fee; a beneficiary who wasn't a joint operator pays the transfer fee (but not duty).
+
+Q: Do I need probate to transfer a car in Tasmania?
+A: Not necessarily. The SRO says the executor named in the will can claim the exemption on a transfer to the beneficiary even where probate hasn't been granted, with a copy of the will and the executor statutory declaration.
+
+Q: What if the car was in joint names?
+A: The surviving owner(s) sign the transfer with the joint-owners exemption statutory declaration. You don't need to prove the death if the Motor Registry already has it recorded; Service Tasmania can check.
+
+Q: Where do I send an SRO exemption application?
+A: The SRO accepts applications by email to dutyhelp@treasury.tas.gov.au or by mail to State Revenue Office, GPO Box 1374, Hobart Tas 7001. For a vehicle transfer, Service Tasmania staff check the declaration at the counter.
+
+
+## Transfer a Northern Territory car registration after a death
+URL: https://afterkeep.github.io/guides/vehicle-registration-after-death-northern-territory/
+
+In the NT, a surviving joint owner can transfer the registration into their name by giving the Motor Vehicle Registry (MVR) an original or certified death certificate. Otherwise, the executor, administrator or beneficiary transfers it with the R11 form and evidence of authority: with a will, a copy of the will, the death certificate, a letter from the executor (if you're the beneficiary) and a grant of probate if the vehicle is worth $20,000 or more. Without a will, the death certificate plus letters of administration (if $20,000 or more), a letter from the Public Trustee, or a letter from the administrator. Stamp duty exemption can be claimed with the exemption application form.
+
+Key facts:
+- Joint owner: death certificate only
+- Probate only if car worth $20,000+
+- Stamp duty exemption available
+- Lodge in person, by email or by mail
+
+Steps:
+1. Joint names: the surviving owner can automatically transfer the registration into their name by supplying an original or certified copy of the death certificate to MVR.
+2. There's a will: provide a copy of the will, an original or certified copy of the death certificate, a letter from the executor if you're the beneficiary, and a grant of probate if the vehicle's independent value is $20,000 or more.
+3. No will: provide an original or certified copy of the death certificate and one of: formal letters of administration (if the vehicle is worth $20,000 or more), a letter from the Public Trustee, or a letter from the administrator if you're not the administrator.
+4. A beneficiary who doesn't want the car must give a signed letter of authority to transfer or sell it; the same applies if it's sold to a third party.
+5. Fill in the R11 form (apply to register a vehicle or transfer an NT registered vehicle) and attach evidence of your identity and NT residency plus the ownership evidence above. MVR may ask for more documents.
+6. Claim the stamp duty exemption: the executor, administrator or beneficiary can claim it by submitting the NT application for stamp duty exemption with the transfer.
+7. Lodge it at an MVR office, by email to mvr@nt.gov.au (MVR contacts you about payment) or by mail to Motor Vehicle Registry, GPO Box 530, Darwin NT 0801. MVR's transfer page says a transfer of ownership fee applies; the deceased estates guidance doesn't say it's waived.
+8. Selling to someone outside the estate: the executor or administrator first gives MVR the documents above to confirm authority to sell, then lodges a notice of disposal or gives the buyer evidence of ownership.
+
+Q: What happens to car registration when someone dies in the NT?
+A: A surviving joint owner can transfer it into their name with the death certificate. Otherwise the executor, administrator or beneficiary transfers it through the Motor Vehicle Registry with an R11 form and proof of authority.
+
+Q: Do I need probate to transfer a car in the NT?
+A: Only if the vehicle's independent value is $20,000 or more. Below that, with a will, MVR asks for a copy of the will, the death certificate and (for a beneficiary) a letter from the executor.
+
+Q: What if there's no will?
+A: Give MVR the death certificate and letters of administration (if the vehicle is worth $20,000 or more), a letter from the Public Trustee, or a letter from the administrator.
+
+Q: Is stamp duty payable on an inherited car in the NT?
+A: An exemption can be claimed by the executor, administrator or beneficiary for a vehicle passing under a deceased estate. Submit the NT stamp duty exemption application with the transfer.
+
+Q: Can I do it by email?
+A: Yes. MVR accepts the completed R11 form and documents by email to mvr@nt.gov.au and then contacts you about payment, as well as in person or by mail.
+
+Q: Who do I ask about deceased estates in the NT?
+A: NT.GOV.AU says to contact the Public Trustee for deceased estate enquiries, and MVR (mvr@nt.gov.au, 1300 654 628, 8am to 4pm weekdays) for general registration questions.
+
+
+## Inherited crypto and capital gains tax in Australia
+URL: https://afterkeep.github.io/guides/crypto-tax-deceased-estate-australia/
+
+Under the ATO's rules, crypto passing to a beneficiary under a will or intestacy generally doesn't trigger capital gains tax: the executor disregards the gain or loss, and the beneficiary takes over the deceased's cost base (for crypto bought on or after 20 September 1985, which covers all crypto). Tax arises later, when the beneficiary sells, swaps, gifts or spends it, and they can count the deceased's holding period towards the 12-month CGT discount. Exceptions: if crypto passes to a foreign resident, a charity or a super fund, CGT applies at death in the 'date of death' return. Sales or swaps the executor makes while winding up the estate are taxed under normal rules. So the transaction history matters as much as the keys.
+
+Key facts:
+- Inheriting: generally no CGT
+- Beneficiary takes deceased's cost base
+- Holding period carries over for discount
+- Foreign resident / charity / super fund: CGT at death
+
+Steps:
+1. Find the records first. The ATO says crypto holders should keep receipts, dates, the purpose and other party (a wallet address is enough), exchange records, the Australian dollar value at each transaction, and digital wallet records and keys. Export exchange histories before any account is closed.
+2. Work out each holding's cost base. For assets the deceased acquired on or after 20 September 1985, the beneficiary's first cost base element is generally the deceased's cost base on the day they died. The ATO treats each crypto asset as a separate CGT asset.
+3. Transfer to beneficiaries: if the crypto passes under the will, intestacy, as a distribution in place of money, or under a qualifying deed of arrangement, the executor (legal personal representative) disregards any gain or loss and there's generally no CGT for the beneficiary at that point.
+4. Watch the exceptions: if crypto passes to a foreign resident beneficiary (where the deceased was an Australian resident and the asset isn't taxable Australian property for them), or to a charity or complying super fund, the gain or loss is worked out using market value at death and reported in the deceased's date of death return.
+5. Report any disposals the deceased made before death (sales, swaps, conversions, spending crypto) in the date of death tax return. Any net capital losses the deceased hadn't used lapse; they don't pass to the estate or beneficiaries.
+6. If the executor sells or swaps crypto while winding up the estate, the ATO says normal CGT rules apply to the executor's capital gain or loss.
+7. When the beneficiary later disposes of it, the normal rules apply. They can treat the crypto as owned since the deceased acquired it when checking the 12-month discount. The ATO's CGT calculator can't be used for inherited assets, so the gain has to be worked out manually (or by an adviser).
+8. Keep records for 5 years from the later of when they're prepared, when the transactions are complete, or the year the CGT event happens.
+
+Q: Do you pay capital gains tax on inherited crypto in Australia?
+A: Not when you inherit it, generally. The ATO says there are generally no CGT implications when an asset passes to a beneficiary under a will or intestacy. CGT may apply when you later sell, swap, gift or spend the crypto.
+
+Q: What is the cost base of inherited crypto?
+A: Generally the deceased's own cost base on the day they died, because they acquired it after 20 September 1985. Market value at death is used only in specific cases, such as pre-1985 assets, which doesn't apply to crypto.
+
+Q: Does the 12-month CGT discount reset when I inherit crypto?
+A: No. For the discount, the ATO lets you treat an inherited asset as owned since the deceased acquired it (if they acquired it on or after 20 September 1985).
+
+Q: Can I use the deceased's unused capital losses?
+A: No. The ATO says unapplied net capital losses don't transfer to a beneficiary or the legal personal representative, and losses that can't be used in the date of death return lapse.
+
+Q: When does CGT apply at the date of death?
+A: When the crypto passes to a foreign resident beneficiary (in the circumstances the ATO lists), a charity or tax-exempt entity, or a complying super fund. The gain is worked out at market value at death and reported in the date of death tax return.
+
+Q: What if the executor sells the crypto before distributing it?
+A: Then the executor makes the disposal and normal CGT rules apply to that capital gain or loss. Swapping one crypto for another is also a CGT event.
 
 
 ## Bitwarden vs 1Password for emergency access
